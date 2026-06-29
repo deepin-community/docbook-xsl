@@ -24,7 +24,7 @@ execute_after_dh_installdocs:
                 files=`find $${i} -mindepth 2 -name README`; \
                 for j in $${files}; do \
                         verz=`echo $${j} | sed -e 's#.*/\([^/]*\)/README#\1#g'`; \
-                        gzip -9 -c $${j} > $(CURDIR)/debian/$${i}/usr/share/doc/$${i}/README.$${verz}.gz; \
+                        gzip -n9 -c $${j} > $(CURDIR)/debian/$${i}/usr/share/doc/$${i}/README.$${verz}.gz; \
                 done; \
         done
 

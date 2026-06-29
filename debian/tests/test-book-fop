@@ -1,0 +1,11 @@
+#!/bin/sh
+
+testdir="$(dirname $0)"
+cd "$testdir"
+
+xsltproc  \
+    --output "$AUTOPKGTEST_TMP"/book-fop.xml \
+    /usr/share/xml/docbook/stylesheet/docbook-xsl/fo/docbook.xsl \
+    book.xml 2>&1
+
+xmllint --format "$AUTOPKGTEST_TMP"/book-fop.xml > "$AUTOPKGTEST_TMP"/book-fop-pretty.xml

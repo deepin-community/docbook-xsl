@@ -1,2 +1,6 @@
-Repository: https://github.com/docbook/xslt10-stylesheets
+Name: DocBook
+Archive: SourceForge
+Bug-Database: https://github.com/docbook/xslt10-stylesheets/issues
+Bug-Submit: https://github.com/docbook/xslt10-stylesheets/issues/new
+Repository: https://github.com/docbook/xslt10-stylesheets.git
 Repository-Browse: https://github.com/docbook/xslt10-stylesheets

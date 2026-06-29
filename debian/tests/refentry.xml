@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE refentry PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                   "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd">
+<refentry id='refentry'>
+
+<refmeta>
+    <refentrytitle>REFENTRY</refentrytitle>
+    <manvolnum>1</manvolnum>
+    <refmiscinfo class='date'>2023-10-25</refmiscinfo>
+    <refmiscinfo class='source'>docbook-xsl</refmiscinfo>
+    <refmiscinfo class='manual'>MANUAL TEXT</refmiscinfo>
+</refmeta>
+
+<refnamediv>
+    <refname>refentry</refname>
+    <refpurpose>
+    Example docbook manual page.
+    </refpurpose>
+</refnamediv>
+
+<refsynopsisdiv id='synopsis'>
+    <cmdsynopsis>
+        <command>refentry</command>
+        <arg><option>-f </option><replaceable class="parameter">fix</replaceable></arg>
+        <arg><option>-d<replaceable class="parameter">n</replaceable></option></arg>
+        <arg rep="repeat"><replaceable class="parameter">file</replaceable></arg>
+    </cmdsynopsis>
+</refsynopsisdiv>
+
+<refsect1 id='description'><title>DESCRIPTION</title>
+    <para>
+    <command>refentry</command> is an example docbook manual page entry.
+    </para>
+</refsect1>
+
+<refsect1 id='authors'><title>AUTHORS</title>
+    <para>Petter Reinholdtsen</para>
+</refsect1>
+</refentry>

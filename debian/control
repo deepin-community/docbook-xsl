@@ -3,11 +3,11 @@ Section: text
 Priority: optional
 Maintainer: Debian QA Group <packages@qa.debian.org>
 Build-Depends: debhelper-compat (= 13),
-               docbook-xml (>> 4.4),
+               docbook-xml,
                docbook5-xml,
                libxml2-utils
 Build-Depends-Indep: xml-core
-Standards-Version: 4.5.0
+Standards-Version: 4.6.2
 Vcs-Git: https://salsa.debian.org/debian/docbook-xsl.git
 Vcs-Browser: https://salsa.debian.org/debian/docbook-xsl
 Homepage: https://github.com/docbook/wiki/wiki/DocBookXslStylesheets
@@ -17,7 +17,7 @@ Architecture: all
 Multi-Arch: foreign
 Provides: docbook-xsl-nons
 Depends: ${misc:Depends}
-Recommends: docbook-xml (>= 4.1.2-4)
+Recommends: docbook-xml
 Suggests: dbtoepub,
           docbook-xsl-doc-html | docbook-xsl-doc-pdf | docbook-xsl-doc-text | docbook-xsl-doc,
           docbook-xsl-saxon,
@@ -43,7 +43,7 @@ Package: docbook-xsl-ns
 Architecture: all
 Multi-Arch: foreign
 Depends: ${misc:Depends}
-Recommends: docbook5-xml (>> 5)
+Recommends: docbook5-xml
 Suggests: dbtoepub,
           docbook-xsl-doc-html | docbook-xsl-doc-pdf | docbook-xsl-doc-text | docbook-xsl-doc,
           docbook-xsl-saxon,

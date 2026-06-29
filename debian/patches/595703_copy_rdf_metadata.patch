@@ -1,11 +1,17 @@
+Description: Copy existing RDF meta data to FO output.
+ As far as Petter Reinholdtsen can tell, this patch has never been
+ part of a Debian release.  Not sure why.
 Author: Brian M. Carlson <sandals@crustytoothpaste.net>
 Acked-By: Daniel Leidert <dleidert@debian.org>
-Description: Copy existing RDF meta data to FO output.
 Bug-Debian: http://bugs.debian.org/595703
+Forwarded: https://sourceforge.net/p/docbook/feature-requests/448/
+Last-Updated: 2023-10-23
 
---- a/docbook-xsl-ns/fo/fop1.xsl
-+++ b/docbook-xsl-ns/fo/fop1.xsl
-@@ -152,6 +152,7 @@
+Index: docbook-xsl/docbook-xsl-ns/fo/fop1.xsl
+===================================================================
+--- docbook-xsl.orig/docbook-xsl-ns/fo/fop1.xsl	2023-10-23 20:39:22.486913195 +0200
++++ docbook-xsl/docbook-xsl-ns/fo/fop1.xsl	2023-10-23 20:39:22.482913173 +0200
+@@ -128,6 +128,7 @@
    <fo:declarations>
      <x:xmpmeta xmlns:x="adobe:ns:meta/">
        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -13,9 +19,11 @@ Bug-Debian: http://bugs.debian.org/595703
          <rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/">
            <!-- Dublin Core properties go here -->
  
---- a/docbook-xsl/fo/fop1.xsl
-+++ b/docbook-xsl/fo/fop1.xsl
-@@ -150,6 +150,7 @@
+Index: docbook-xsl/docbook-xsl/fo/fop1.xsl
+===================================================================
+--- docbook-xsl.orig/docbook-xsl/fo/fop1.xsl	2023-10-23 20:39:22.486913195 +0200
++++ docbook-xsl/docbook-xsl/fo/fop1.xsl	2023-10-23 20:39:22.482913173 +0200
+@@ -126,6 +126,7 @@
    <fo:declarations>
      <x:xmpmeta xmlns:x="adobe:ns:meta/">
        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
