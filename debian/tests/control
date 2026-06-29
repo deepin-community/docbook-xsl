@@ -1,0 +1,2 @@
+Tests: test-manpage, test-book-fop
+Depends: @, groff-base, xsltproc, libxml2-utils

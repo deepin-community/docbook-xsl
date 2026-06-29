@@ -4,7 +4,7 @@ Subject: Fixes for russion translation.
 
 Reviewed-By: Daniel Leidert <dleidert@debian.org>
 Bug-Debian: http://bugs.debian.org/638570
-Forwarded: not-yet
+Forwarded: no
 ---
  docbook-xsl/common/ru.xml | 8 ++++----
  1 file changed, 4 insertions(+), 4 deletions(-)

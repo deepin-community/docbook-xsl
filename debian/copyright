@@ -1,10 +1,17 @@
 This package, split of docbook-xsl, was debianized by Daniel Leidert
 <daniel.leidert@wgdd.de>. But docbook-xsl was debianized by Mark Johnson
 <mrj@debian.org> on Mon, 11 Oct 2004 18:37:39 -0400.
-
-It was downloaded from the Sourceforge.net download servers:
-
-  http://downloads.sourceforge.net/docbook/
+Source:
+  https://cdn.docbook.org/release/
+Upstream-Contact:
+  Norman Walsh <ndw@nwalsh.com> and other docbook developers at
+  the Sourceforge DocBook Open Repository. As you can see above, code was
+  also derived from other sources.
+Files-Excluded:
+ docbook-xsl/tools/lib/*.jar
+ docbook-xsl/tools/lib/xalan/*.jar
+ docbook-xsl-ns/tools/lib/*.jar
+ docbook-xsl-ns/tools/lib/xalan/*.jar
 
 Copyright:
 
@@ -39,12 +46,6 @@ Copyright:
                  Copyright (C) 2001 Bob Clary (Netscape Communications).
                  Copyright (C) 2001 Seth Dillingham (Macrobyte Resources).
                  Copyright (C) 2002 Mark Filanowicz (Amdahl IT Services).
-
-Upstream Author:
-
-  Norman Walsh <ndw@nwalsh.com> and other docbook developers at
-  the Sourceforge DocBook Open Repository. As you can see above, code was
-  also derived from other sources.
 
 License and warranty for most parts of the package: MIT/X Consortium License
 
@@ -603,12 +604,11 @@ The Mozilla Public License (MPL) Version 1.1 follows:
 
 ==============================================================================
 
-The Debian packaging is
-
+Files: debian/*
+Copyright:
    Copyright (C) 2004 Mark Johnson <mrj@debian.org>
    Copyright (C) 2006-2011 Daniel Leidert <daniel.leidert@wgdd.de>
-
-and licensed under the GNU General Public license version 2, found at
-`/usr/share/common-licenses/GPL-2', or at your option any later version.
-The current version of the GNU General Public license can also be found at
-`/usr/share/common-licenses/GPL'.
+License: GPL-2+
+ The Debian packaging is licensed under GNU General Public License version 2,
+ found at `/usr/share/common-licenses/GPL-2', or at your option any later
+ version.

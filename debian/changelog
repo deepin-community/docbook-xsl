@@ -1,3 +1,74 @@
+docbook-xsl (1.79.2+dfsg-7) unstable; urgency=medium
+
+  * QA upload.
+
+  * Added missing libxml2-utils dependency for xmllint to autopkgtest control file.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Wed, 01 Nov 2023 07:59:29 +0100
+
+docbook-xsl (1.79.2+dfsg-6) unstable; urgency=medium
+
+  * QA upload.
+
+  * Added new autopkgtest script for book to fo format.
+  * Adjusted d/copyright to list compiled Java jar files as excluded files.
+  * Extended 1000-locale-nb-typos.patch with more translations already upstreamed.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Sat, 28 Oct 2023 11:26:30 +0200
+
+docbook-xsl (1.79.2+dfsg-5) unstable; urgency=medium
+
+  * QA upload.
+
+  * Adjusted autopkgtest script to run from source root.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Wed, 25 Oct 2023 15:49:10 +0200
+
+docbook-xsl (1.79.2+dfsg-4) unstable; urgency=medium
+
+  * QA upload.
+
+  * Removed obsolete preinst and postinst scripts.
+  * Added simple autopkgtest script testing docbook -> man page generation.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Wed, 25 Oct 2023 06:22:40 +0200
+
+docbook-xsl (1.79.2+dfsg-3) unstable; urgency=medium
+
+  * QA upload.
+
+  [ Bastian Germann ]
+  * Correct source URL and prepare some DEP-5 fields
+
+  [ Petter Reinholdtsen ]
+  * Corrected incorrect capitalization of two Norwegian Bokmål strings.
+  * Updated Standards-Version from 4.5.0 to 4.6.2.  No changes needed.
+  * Corrected patch metadata in 638570_lang_russian.patch.
+  * Added 1010-no-exec-data.patch to drop exec bit on data files.
+    Thanks lintian.
+  * Refreshed and updated metadata of 595703_copy_rdf_metadata.patch.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Mon, 23 Oct 2023 20:43:30 +0200
+
+docbook-xsl (1.79.2+dfsg-2) unstable; urgency=medium
+
+  * QA upload.
+
+  [ Boyuan Yang ]
+  * QA upload.
+  * debian/rules: Use "gzip -n9" instead of "gzip -9" for
+    reproducibility .
+
+  [ Debian Janitor ]
+  * Set upstream metadata fields: Archive, Bug-Database, Bug-Submit, Name,
+    Repository.
+  * Remove constraints unnecessary since stretch:
+    + Build-Depends: Drop versioned constraint on docbook-xml.
+    + docbook-xsl: Drop versioned constraint on docbook-xml in Recommends.
+    + docbook-xsl-ns: Drop versioned constraint on docbook5-xml in Recommends.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Wed, 25 May 2022 19:29:24 +0100
+
 docbook-xsl (1.79.2+dfsg-1) unstable; urgency=medium
 
   * QA upload.

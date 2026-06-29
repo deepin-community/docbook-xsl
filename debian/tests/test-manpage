@@ -1,0 +1,11 @@
+#!/bin/sh
+
+testdir="$(dirname $0)"
+cd "$testdir"
+
+xsltproc  \
+    --output "$AUTOPKGTEST_TMP"/refentry.1 \
+    /usr/share/xml/docbook/stylesheet/docbook-xsl/manpages/docbook.xsl \
+    refentry.xml 2>&1
+
+nroff -man "$AUTOPKGTEST_TMP"/refentry.1  > "$AUTOPKGTEST_TMP"/refentry.txt

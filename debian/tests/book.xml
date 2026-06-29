@@ -1,0 +1,571 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE book PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN"
+ "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" []>
+
+<book id="index" lang="en">
+  <bookinfo>
+    <title>Book title</title>
+    <subtitle>The subtitle</subtitle>
+    <pubdate>2020-01-01</pubdate>
+    <authorgroup>
+      <author>
+	<firstname>First</firstname>
+	<surname>Author</surname>
+      </author>
+      <author>
+	<firstname>Second</firstname>
+	<surname>Author</surname>
+      </author>
+      <author>
+	<firstname>Third</firstname>
+	<surname>Author</surname>
+      </author>
+      <editor>
+	<firstname>First</firstname>
+	<surname>Editor</surname>
+      </editor>
+    </authorgroup>
+    <othercredit>
+      <firstname>John</firstname>
+      <surname>Doe</surname>
+      <contrib>
+	Extensive review and rough drafts of Section 1.3, 1.4, and 1.5
+      </contrib>
+    </othercredit>
+    <othercredit class="graphicdesigner">
+      <firstname>Graphic</firstname>
+      <surname>Designer</surname>
+    </othercredit>
+    <othercredit class="productioneditor">
+      <firstname>Production</firstname>
+      <surname>Editor</surname>
+    </othercredit>
+    <othercredit class="copyeditor">
+      <firstname>Copy</firstname>
+      <surname>Editor</surname>
+    </othercredit>
+    <othercredit class="technicaleditor">
+      <firstname>Technical</firstname>
+      <surname>Editor</surname>
+    </othercredit>
+    <othercredit class="translator">
+      <firstname>Language</firstname>
+      <surname>Translator</surname>
+    </othercredit>
+    <publisher>
+      <publishername>The Publisher</publishername>
+      <address><city>Publisher City</city></address>
+    </publisher>
+
+    <copyright>
+      <year>2020</year>
+      <holder>First Copyright Holder</holder>
+    </copyright>
+
+    <copyright>
+      <year>2020</year>
+      <holder>Second Copyright Holder</holder>
+    </copyright>
+
+    <legalnotice>
+      <para>
+	The legal notice, first paragraph.
+      </para>
+      <para>
+	The legal notice, second paragraph.
+      </para>
+    </legalnotice>
+
+    <abstract>
+      <para>
+	Abstract first paragraph.
+      </para>
+    </abstract>
+
+    <revhistory>
+      <revision>
+        <revnumber>0.1</revnumber>
+        <date>2019-01-01</date>
+        <authorinitials>FA</authorinitials>
+        <revremark>
+          First test.
+        </revremark>
+      </revision>
+
+      <revision>
+        <revnumber>0.2</revnumber>
+        <date>2020-01-01</date>
+        <authorinitials>FA</authorinitials>
+        <revremark>
+          Wrapped up final release.
+        </revremark>
+      </revision>
+    </revhistory>
+  </bookinfo>
+
+  <dedication id="dedication">
+    <para>Some dedication is nice.</para>
+  </dedication>
+
+  <preface id="preface">
+    <title>Preface title</title>
+    
+    <para>Preface first paragraph.</para>
+    
+    <blockquote>
+      <para>
+	A simple block quote.
+      </para>
+    </blockquote>
+    
+    <para>
+      Words can be <emphasis role="bold">emphasised in bold</emphasis>
+      or simply <emphasis>emphasised</emphasis>.
+    </para>
+  </preface>
+  
+  <chapter label="">
+    <title>First chapter title, empty chapter label</title>
+    <indexterm id='chapters' class='startofrange'><primary>Chapter</primary></indexterm>
+    <para>This is the first chapter first paragraph.</para>
+
+    <para>Direct link to example.com: <ulink
+    url="https://www.example.com"/>.  A more <ulink
+    url="https://www.example.com">inline link</ulink>.</para>
+    <indexterm><primary>Links</primary></indexterm>
+    <indexterm><primary>*</primary></indexterm>
+    <indexterm><primary>ø-middle</primary></indexterm>
+    <indexterm><primary>æ-first</primary></indexterm>
+    <indexterm><primary>å-last</primary></indexterm>
+
+    <para>
+      This text is a <quote>quoted</quote> word, while this one has
+      <quote>recursive <quote>quotes <quote>inside
+      <quote>quotes</quote> all</quote> the</quote> way</quote>.
+    </para>
+    <indexterm><primary>Quotes</primary></indexterm>
+
+    <!-- from https://tdg.docbook.org/tdg/4.5/table.html, adjusted
+         with colwidth -->
+    <table frame='all' id="table">
+      <title>Sample Table</title>
+    <tgroup cols='5' align='left' colsep='1' rowsep='1'>
+      <colspec colname='c1' colwidth='1*'/>
+      <colspec colname='c2' colwidth='2*'/>
+      <colspec colname='c3' colwidth='2*'/>
+      <colspec colnum='5' colname='c5' colwidth='2*'/>
+      <thead>
+	<row>
+	  <entry namest="c1" nameend="c2" align="center">Horizontal Span</entry>
+	  <entry>a3</entry>
+	  <entry>a4</entry>
+	  <entry>a5</entry>
+	</row>
+      </thead>
+      <tfoot>
+	<row>
+	  <entry>f1</entry>
+	  <entry>f2</entry>
+	  <entry>f3</entry>
+	  <entry>f4</entry>
+	  <entry>f5</entry>
+	</row>
+      </tfoot>
+      <tbody>
+	<row>
+	  <entry>b1</entry>
+	  <entry>b2</entry>
+	  <entry>b3</entry>
+	  <entry>b4</entry>
+	  <entry morerows='1' valign='middle'><para>  <!-- Pernicous Mixed Content -->
+	  Vertical Span</para></entry>
+	</row>
+	<row>
+	  <entry>c1</entry>
+	  <entry namest="c2" nameend="c3" align='center' morerows='1' valign='bottom'>Span Both</entry>
+	  <entry>c4</entry>
+	</row>
+	<row>
+	  <entry>d1</entry>
+	  <entry>d4</entry>
+	  <entry>d5</entry>
+	</row>
+      </tbody>
+    </tgroup>
+    </table>
+
+    <!-- from https://tdg.docbook.org/tdg/4.5/equation.html -->
+    <equation id="equation">
+      <title>Fermat's Last Theorem</title>
+      <alt>x^n + y^n &ne; z^n &forall; n &gt; 2</alt>
+      <mathphrase>x<superscript>n</superscript>
+      + y<superscript>n</superscript>
+      ≠ z<superscript>n</superscript>
+      ∀ n ≠ 2</mathphrase>
+    </equation>
+
+    <para>
+      It is useful to imagine what can be found in
+      <xref linkend="secondchapter"/>, not be confused with the
+      marvells found in <xref linkend="firstpart"/> or in
+      <xref linkend="firstsection"/>.  But the stuff in
+      <xref linkend="fullappendix"/> and <xref linkend="preface"/> is
+      unbelievable.  The cells in <xref linkend="table"/> do not use
+      <xref linkend="equation"/>.  The quote in
+      <xref linkend="dedication"/> is great and the example in
+      <xref linkend="example"/> is important.  When it comes to Q and
+      A sessions, check <xref linkend="qa"/> look at
+      <xref linkend="tobeornot"/> focusing on <xref linkend="tobe"/>.
+      If you like colors, check out <xref linkend="figure"/>.
+      Check sidebar <xref linkend="sidebar"/> if you are curious, and
+      <xref linkend="note"/>, <xref linkend="caution"/>,
+      <xref linkend="warning"/>, <xref linkend="tip"/> or
+      <xref linkend="important"/> if you need more information.
+      Please follow <xref linkend="procedure"/> and pay special
+      attention to <xref linkend="firststep"/>.
+      Extra stuff can be found from <xref linkend="bridgehead"/>, with
+      sources listed in <xref linkend="bibliography"/>.
+    </para>
+
+    <para>One can even add foot notes<footnote> <para>This is a foot
+    note, citing Some Author, <citetitle>Famous Work</citetitle>
+    </para></footnote> to paragraphs.</para>
+
+    <tip id="tip">
+      <para>Tip paragraph.</para>
+    </tip>
+
+    <note id="note">
+      <para>Note paragraph.</para>
+    </note>
+
+    <caution id="caution">
+      <para>Caution paragraph.</para>
+    </caution>
+
+    <important id="important">
+      <para>Important paragraph.</para>
+    </important>
+
+    <warning id="warning">
+      <para>Warning paragraph.</para>
+    </warning>
+
+    <bridgehead id="bridgehead" renderas='sect3'>Not a Real Section Heading, but a Bridgehead</bridgehead>
+    
+    <!-- from https://tdg.docbook.org/tdg/4.5/example.html -->
+    <example id="example">
+      <title>A C main() Function</title>
+    <programlisting>
+int main(int argc, char *argv[]) { return 0; }
+    </programlisting>
+    </example>
+    <indexterm>
+      <primary>Examples</primary>
+    </indexterm>
+    <indexterm>
+      <primary>Code example</primary>
+      <seealso>Examples</seealso>
+    </indexterm>
+
+    <sidebar id="sidebar">
+      <title>Sidebar title</title>
+      <para>Sidebar text might be useful.</para>
+    </sidebar>
+
+    <figure id="figure">
+      <title>A simple formal figure</title>
+      <mediaobject>
+	<imageobject>
+	  <imagedata fileref="circles.svg"/>
+	</imageobject>
+	<textobject>
+	  <phrase>Nice colors give you a new view</phrase>
+	</textobject>
+      </mediaobject>
+    </figure>
+
+    <!-- from https://tdg.docbook.org/tdg/4.5/msgset.html -->
+    <msgset>
+      <msgentry>
+	<msg>
+	  <msgmain>
+            <msgtext><para>Record failed CRC</para></msgtext>
+	  </msgmain>
+	  <msgsub>
+            <msgtext><para>Record <replaceable>n</replaceable>
+            in <replaceable>database</replaceable></para></msgtext>
+	  </msgsub>
+	  <msgrel>
+            <msgtext><para>File read error on 
+            <replaceable>database</replaceable></para></msgtext>
+	  </msgrel>
+	  <msgrel>
+            <msgtext><para>Panic! Corrupt record!</para></msgtext>
+	  </msgrel>
+	</msg>
+	<msginfo>
+          <msglevel>severe</msglevel>
+          <msgorig>server</msgorig>
+          <msgaud>all</msgaud>
+	</msginfo>
+	<msgexplan>
+          <para>
+            Indicates that some sort of error occurred while attempting to load
+            a record from the database.  Retry.  If failure persists,
+            contact the database administrator.
+          </para>
+	</msgexplan>
+      </msgentry>
+      <!-- more entries -->
+    </msgset>
+
+    <!-- from https://tdg.docbook.org/tdg/4.5/procedure.html -->
+    <procedure id="procedure">
+      <title>An Example Procedure</title>
+      <step id="firststep">
+	<para>
+	  A Step
+	</para>
+      </step>
+      <step>
+	<para>
+	  Another Step
+	</para>
+	<substeps>
+	  <step>
+	    <para>
+              Substeps can be nested indefinitely deep.
+	    </para>
+	  </step>
+	</substeps>
+      </step>
+      <step>
+	<para>
+	  A Final Step
+	</para>
+      </step>
+    </procedure>
+
+    <section>
+      <title>Questions in philosophy</title>
+
+      <qandaset id="qa" defaultlabel='qanda'>
+	<qandaentry id="tobeornot">
+	  <question id="tobe">
+	    <para>
+To be, or not to be?
+	    </para>
+	  </question>
+	  <answer>
+	    <para>
+That is the question.
+	    </para>
+	  </answer>
+	</qandaentry>
+      </qandaset>
+    </section>
+  </chapter>
+ 
+  <chapter id="secondchapter">
+    <title>Second chapter title, unset chapter label</title>
+    <para>This is the second chapter first paragraph.</para>
+
+    <indexterm startref='chapters' class='endofrange'/>
+  </chapter>
+
+  <!-- disabled as dblatex do not handle this
+  <article id="article">
+    <title>Article Title</title>
+    <para>First Article paragraph.</para>
+  </article>
+  -->
+
+  <part id="firstpart">
+    <title>First part title</title>
+    <partintro>
+      <para>First part first paragraph</para>
+    </partintro>
+    <chapter>
+      <title>First part chapter title</title>
+      <para>First part first chapter, first paragraph</para>
+    </chapter>
+  </part>
+
+  <part>
+    <title>Second Part title</title>
+    <partintro>
+      <title>Second part intro title</title>
+      <para>Second part intro first paragraph</para>
+    </partintro>
+    <chapter>
+      <title>Second part chapter title</title>
+      <para>Second part first chapter, first paragraph</para>
+      <section id="firstsection">
+	<title>Section title</title>
+	<para>First section paragraph.</para>
+      </section>
+    </chapter>
+  </part>
+
+  <glossary>
+    <glossentry id="glossaryterm">
+      <glossterm>glossary term</glossterm>
+      <indexterm>
+	<primary>glossary term</primary>
+    </indexterm>
+    <glossdef>
+      <para>the glossary definition is important too</para>
+    </glossdef>
+    </glossentry>
+    <glossentry id="glossaryword">
+      <glossterm>glossary word</glossterm>
+      <indexterm>
+	<primary>glossary word</primary>
+      </indexterm>
+      <glossdef>
+	<para>every glossary entry need a definition.</para>
+	<glossseealso otherterm="glossaryterm">glossary term</glossseealso>
+      </glossdef>
+      <glossdef>
+	<para>they can even have several definitions</para>
+      </glossdef>
+    </glossentry>
+    <glossentry>
+      <glossterm>simple glossary term</glossterm>
+      <glosssee otherterm="glossaryterm"/>
+    </glossentry>
+  </glossary>
+
+  <!-- from https://tdg.docbook.org/tdg/4.5/bibliography.html -->
+  <bibliography id="bibliography">
+    <bibliodiv>
+      <title>Books</title>
+
+    <biblioentry>
+      <abbrev>AhoSethiUllman96</abbrev>
+      <authorgroup>
+	<author><firstname>Alfred V.</firstname><surname>Aho</surname></author>
+	<author><firstname>Ravi</firstname><surname>Sethi</surname></author>
+	<author><firstname>Jeffrey D.</firstname><surname>Ullman</surname></author>
+      </authorgroup>
+      <copyright><year>1996</year>
+      <holder>Bell Telephone Laboratories, Inc.</holder></copyright>
+      <editor><firstname>James T.</firstname><surname>DeWolf</surname></editor>
+      <isbn>0-201-10088-6</isbn>
+      <publisher>
+	<publishername>Addison-Wesley Publishing Company</publishername>
+      </publisher>
+      <title>Compilers, Principles, Techniques, and Tools</title>
+    </biblioentry>
+
+    <biblioentry xreflabel="Kites75">
+      <authorgroup>
+	<author><firstname>Andrea</firstname><surname>Bahadur</surname></author>
+	<author><firstname>Mark</firstname><surname>Shwarek</surname></author>
+      </authorgroup>
+      <copyright><year>1974</year><year>1975</year>
+      <holder>Product Development International Holding N. V.</holder>
+      </copyright>
+      <isbn>0-88459-021-6</isbn>
+      <publisher>
+	<publishername>Plenary Publications International, Inc.</publishername>
+      </publisher>
+      <title>Kites</title>
+      <subtitle>Ancient Craft to Modern Sport</subtitle>
+      <pagenums>988-999</pagenums>
+    </biblioentry>
+
+    </bibliodiv>
+    <bibliodiv>
+      <title>Periodicals</title>
+
+    <biblioentry>
+      <abbrev>Walsh97</abbrev>
+      <biblioset relation='journal'>
+	<title>XML: Principles, Tools, and Techniques</title>
+	<publisher>
+	  <publishername>O'Reilly &amp; Associates, Inc.</publishername>
+	</publisher>
+	<issn>1085-2301</issn>
+	<editor><firstname>Dan</firstname><surname>Connolly</surname></editor>
+      </biblioset>
+      <biblioset relation='article'>
+	<title>A Guide to XML</title>
+	<author><surname>Walsh</surname><firstname>Norman</firstname></author>
+	<copyright><year>1997</year><holder>ArborText, Inc.</holder></copyright>
+	<pagenums>97-108</pagenums>
+      </biblioset>
+    </biblioentry>
+      <biblioentry>
+	<abbrev>Einstein2009</abbrev>
+	<biblioset relation='journal'>
+	  <title>History of Science</title>
+	  <publisher>
+	    <publishername>SAGE Journals</publishername>
+	  </publisher>
+	  <issn>0073-2753</issn>
+	</biblioset>
+	<biblioset relation='article'>
+	  <title>The Collective Construction of Scientific Memory</title>
+	  <subtitle>The Einstein-Poincaré Connection and its
+	  Discontents, 1905–2005</subtitle>
+	  <author>
+	    <firstname>Yves</firstname>
+	    <surname>Gingras</surname>
+	  </author>
+	  <pubdate>2009-03-01</pubdate>
+	  <biblioid class="doi">10.1177/007327530804600103</biblioid>
+	</biblioset>
+      </biblioentry>
+    </bibliodiv>
+  </bibliography>
+
+  <!-- from https://tdg.docbook.org/tdg/4.5/reference.html -->
+  <reference>
+    <title>Reference Pages</title>
+    <refentry>
+      <refnamediv>
+	<refdescriptor>GNU as</refdescriptor>
+	<refname>as</refname>
+	<refpurpose>the portable GNU assembler</refpurpose>
+      </refnamediv>
+      <refsynopsisdiv>
+	<synopsis>...</synopsis>
+      </refsynopsisdiv>
+      <refsect1>
+	<title>DESCRIPTION</title>
+	<para>...</para>
+      </refsect1>
+    </refentry>
+
+    <refentry>
+      <refnamediv>
+	<refname>awk</refname>
+	<refpurpose>pattern scanning and text processing language</refpurpose>
+      </refnamediv>
+      <refsynopsisdiv>
+	<title>SYNOPSIS</title>
+	<synopsis>...</synopsis>
+      </refsynopsisdiv>
+      <refsect1>
+	<title>DESCRIPTION</title>
+	<para>...</para>
+      </refsect1>
+    </refentry>
+  </reference>
+  
+  <appendix id="fullappendix">
+    <title>Appendix title</title>
+    
+    <indexterm id='appendix' class='startofrange'><primary>Appendix</primary></indexterm>
+    <para>Appendix first paragraph.</para>
+    <para>Appendix second paragraph.</para>
+    <indexterm startref='appendix' class='endofrange'/>
+    
+  </appendix>
+
+  <colophon>
+    <para>Colophon, first paragraph.</para>
+  </colophon>
+</book>
